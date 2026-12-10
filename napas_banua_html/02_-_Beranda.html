@@ -31,7 +31,7 @@
     desktop vs mobile size or multiple steps in a flow - do your best to infer or ask the user] -->
 
 <style>:root{--warna-latar:#F7F7F3;--ruang-8:8px;--warna-teks-pendamping:#587078;--ruang-20:20px;--ruang-12:12px;--warna-teks-utama:#193942;--ruang-16:16px;--sudut-kartu:16px;--warna-putih:#FFF;--warna-utama:#0E6B8C;--warna-tidak-sehat-lembut:#FFF2CF;--warna-tidak-sehat:#775000;--warna-hijau-lembut:#E4F2EB;--warna-darurat:#D62839;--ruang-4:4px;}</style><!-- Figma selected node: 02 · Beranda -->
-<div layer-name="02 · Beranda" style="display:flex;width:390px;height:844px;flex-direction:column;align-items:flex-start;background:#F7F7F3;overflow:hidden;position:absolute;left:0px;top:0px"><div layer-name="Bilah peramban" style="display:flex;padding:8px;align-items:flex-start;gap:8px;align-self:stretch;background:#EFF1EE;overflow:hidden;position:relative"><div layer-name="▣  napasbanua.id" style="flex:1 0 0;color:#587078;text-align:center;font-family:Inter;font-size:12px;font-style:normal;font-weight:500;line-height:145% /* 17.4px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:500;font-size:12px;color:rgba(88,112,120,1)">▣  napasbanua.id</span></div></div><div layer-name="Judul halaman" style="display:flex;padding:20px;align-items:center;gap:12px;align-self:stretch;background:#F7F7F3;overflow:hidden;position:relative"><div layer-name="Lambang paru dan daun" style="display:flex;width:30px;height:30px;justify-content:center;align-items:center;position:relative"><svg id="2:284" style="flex-shrink:0;overflow:hidden;position:absolute;left:0px;top:0px" width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<div layer-name="02 · Beranda" style="display:flex;width:390px;height:844px;flex-direction:column;align-items:flex-start;background:#F7F7F3;overflow:hidden;position:relative"><div layer-name="Bilah peramban" style="display:flex;padding:8px;align-items:flex-start;gap:8px;align-self:stretch;background:#EFF1EE;overflow:hidden;position:relative"><div layer-name="▣  napasbanua.id" style="flex:1 0 0;color:#587078;text-align:center;font-family:Inter;font-size:12px;font-style:normal;font-weight:500;line-height:145% /* 17.4px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:500;font-size:12px;color:rgba(88,112,120,1)">▣  napasbanua.id</span></div></div><div layer-name="Judul halaman" style="display:flex;padding:20px;align-items:center;gap:12px;align-self:stretch;background:#F7F7F3;overflow:hidden;position:relative"><div layer-name="Lambang paru dan daun" style="display:flex;width:30px;height:30px;justify-content:center;align-items:center;position:relative"><svg id="2:284" style="flex-shrink:0;overflow:hidden;position:relative" width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M11.625 4.875C7.5 7.125 3.75 13.5 3.75 19.125C3.75 23.25 6 25.5 9.375 25.125C12 24.75 13.5 23.25 13.5 21V15.75L10.875 18C10.125 18.75 9 17.625 9.75 16.875L13.5 13.125V7.5C13.5 5.625 12.75 4.5 11.625 4.875Z" fill="#0E6B8C"/>
 <path d="M18.375 4.875C22.5 7.125 26.25 13.5 26.25 19.125C26.25 23.25 24 25.5 20.625 25.125C18 24.75 16.5 23.25 16.5 21V15.75L19.125 18C19.875 18.75 21 17.625 20.25 16.875L16.5 13.125V7.5C16.5 5.625 17.25 4.5 18.375 4.875Z" fill="#8EC6AC"/>
 </svg>
@@ -145,7 +145,6 @@ Bukan alat diagnosis.</span></div><div layer-name="Coba kondisi aplikasi" style=
 })();
 </script>
 
-
 <script id="user-session-script">
 (function() {
   const raw = localStorage.getItem('nb_active_user');
@@ -164,14 +163,14 @@ Bukan alat diagnosis.</span></div><div layer-name="Coba kondisi aplikasi" style=
     const totalWarga = 1428 + usersList.length;
 
     const userCard = document.createElement('div');
-    userCard.style.cssText = 'display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-radius:16px;background:#FFFFFF;border:1px solid #DCE6E5;align-self:stretch;';
+    userCard.style.cssText = 'display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-radius:16px;background:#FFFFFF;border:1px solid #DCE6E5;align-self:stretch;flex-shrink:0;';
     userCard.innerHTML = `
       <div style="display:flex;justify-content:space-between;align-items:center;">
         <div>
           <div style="font-size:13px;font-weight:700;color:#193942;">Halo, ${user.nama}</div>
           <div style="font-size:11px;color:#587078;">Kelompok: <b>${user.kelompok}</b> • ${user.wilayah}</div>
         </div>
-        <button onclick="localStorage.removeItem('nb_active_user');window.location.href='01b_-_Auth.html';"
+        <button id="nb-auth-btn" type="button"
           style="padding:6px 10px;border-radius:10px;border:1px solid #DCE6E5;background:#F7F7F3;color:#0E6B8C;font-size:11px;font-weight:600;cursor:pointer;">
           ${user.isGuest ? 'Masuk / Daftar' : 'Ganti Akun'}
         </button>
@@ -189,6 +188,22 @@ Bukan alat diagnosis.</span></div><div layer-name="Coba kondisi aplikasi" style=
       </div>
     `;
     areaGulir.insertBefore(userCard, areaGulir.firstChild);
+
+    const authBtn = document.getElementById('nb-auth-btn');
+    if (authBtn) {
+      authBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        localStorage.removeItem('nb_active_user');
+        window.location.href = '01b_-_Auth.html';
+      }, true);
+    }
+
+    // Cegah kartu/baris di dalam area gulir menyusut atau terpotong saat scroll
+    Array.from(areaGulir.children).forEach(child => {
+      child.style.flexShrink = '0';
+      child.style.overflow = 'visible';
+    });
   }
 })();
 </script>
