@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang='id'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+
+<style id="interactive-btn-style">
+  [layer-name^="Ke "], [data-clickable="true"] {
+    cursor: pointer !important;
+    transition: transform 0.12s ease, filter 0.15s ease, opacity 0.15s ease !important;
+    user-select: none;
+  }
+  [layer-name^="Ke "]:hover, [data-clickable="true"]:hover {
+    filter: brightness(0.92);
+  }
+  [layer-name^="Ke "]:active, [data-clickable="true"]:active {
+    transform: scale(0.97);
+    filter: brightness(0.85);
+  }
+</style>
+
+</head>
+<body style='margin:0;background:#1e1e1e;display:flex;justify-content:center;'>
+<!-- [Note for AI: This is raw Figma design HTML that uses absolute positioning or not quite perfect responsiveness. When
+    converting to code, make it fully responsive by avoiding absolute positioning and instead
+    use modern CSS techniques like flexbox, grid, and responsive units to look great on ALL screen sizes fluidly. Ensure it looks good
+    on all device sizes - mobile, tablet, and desktop. Preserve the design as perfectly as
+    possible, 100% pixel perfect is what we want in the output code. In some cases, there may be a placeholder grey square instead of an image.
+    We want to retain that placeholder square, not try to replace it with a better image. Note there may be
+    multiple screens in the figma design - sometimes this represents different states like
+    desktop vs mobile size or multiple steps in a flow - do your best to infer or ask the user] -->
+
+<style>:root{--ruang-24:24px;--ruang-20:20px;--warna-latar:#F7F7F3;--warna-teks-utama:#193942;--warna-darurat:#D62839;--sudut-kartu:16px;--warna-putih:#FFF;--warna-utama:#0E6B8C;}</style><!-- Figma selected node: 25 · Nomor layanan contoh -->
+<div layer-name="25 · Nomor layanan contoh" style="display:flex;width:390px;height:844px;padding:24px;flex-direction:column;justify-content:center;align-items:flex-start;gap:20px;background:#F7F7F3;overflow:hidden;position:absolute;left:0px;top:0px"><div layer-name="Nomor belum diverifikasi" style="align-self:stretch;color:#193942;font-family:Inter;font-size:28px;font-style:normal;font-weight:700;line-height:145% /* 40.6px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:700;font-size:28px;color:rgba(25,57,66,1)">Nomor belum diverifikasi</span></div><div layer-name="Nomor rumah sakit pada contoh ini bukan nomor" style="align-self:stretch;color:#193942;font-family:Inter;font-size:16px;font-style:normal;font-weight:400;line-height:145% /* 23.2px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:400;font-size:16px;color:rgba(25,57,66,1)">Nomor rumah sakit pada contoh ini bukan nomor layanan aktif. Tidak ada panggilan yang dilakukan.</span></div><div layer-name="Untuk keadaan darurat, segera ke IGD atau hub" style="align-self:stretch;color:#D62839;font-family:Inter;font-size:16px;font-style:normal;font-weight:600;line-height:145% /* 23.2px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:600;font-size:16px;color:rgba(214,40,57,1)">Untuk keadaan darurat, segera ke IGD atau hubungi 119.</span></div><div layer-name="Ke · Daftar rumah sakit" data-component-name="Tombol" data-variant-name="Jenis=Sekunder" props='{Label:Kembali ke daftar RS,Jenis:Sekunder}' style="display:flex;height:52px;padding:14px 20px;justify-content:center;align-items:center;gap:10px;flex-shrink:0;align-self:stretch;border-radius:16px;border:1px solid #DCE6E5;background:#FFF;position:relative"><svg id="I2:2082;2:104" layer-name="Icône · arrow" style="overflow:hidden;position:relative" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M3.33337 10.0002H16.6667M12.5 14.1668L16.6667 10.0002L12.5 5.8335" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#0E6B8C"/>
+</svg>
+<div layer-name="Lanjutkan" style="color:#0E6B8C;font-family:Inter;font-size:16px;font-style:normal;font-weight:600;line-height:145% /* 23.2px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:600;font-size:16px;color:rgba(14,107,140,1)">Kembali ke daftar RS</span></div></div><div layer-name="Ke · tel119" data-component-name="Tombol" data-variant-name="Jenis=Sekunder" props='{Label:Hubungi 119,Jenis:Sekunder}' style="display:flex;height:52px;padding:14px 20px;justify-content:center;align-items:center;gap:10px;flex-shrink:0;align-self:stretch;border-radius:16px;border:1px solid #DCE6E5;background:#FFF;position:relative"><svg id="I2:2086;2:104" layer-name="Icône · arrow" style="overflow:hidden;position:relative" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M3.33337 10.0002H16.6667M12.5 14.1668L16.6667 10.0002L12.5 5.8335" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#0E6B8C"/>
+</svg>
+<div layer-name="Lanjutkan" style="color:#0E6B8C;font-family:Inter;font-size:16px;font-style:normal;font-weight:600;line-height:145% /* 23.2px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:600;font-size:16px;color:rgba(14,107,140,1)">Hubungi 119</span></div></div></div>
+
+
+
+<script id="figma-auto-router">
+(function() {
+  const routes = [{"target": "16_-_Daftar_rumah_sakit.html", "layer": "Ke · Daftar rumah sakit", "texts": ["Kembali ke daftar RS"], "box": {"x": 24.0, "y": 468.0, "w": 342.0, "h": 52.0}}];
+  const root = document.querySelector('[layer-name]') || document.body.firstElementChild || document.body;
+
+  routes.forEach(r => {
+    // 1. Cocokkan langsung berdasarkan atribut layer-name
+    if (r.layer) {
+      root.querySelectorAll('[layer-name]').forEach(el => {
+        if (el.getAttribute('layer-name') === r.layer) {
+          el.style.cursor = 'pointer'; el.setAttribute('data-clickable', 'true');
+          el.addEventListener('click', function(e) {
+            e.stopPropagation();
+            window.location.href = encodeURI(r.target);
+          });
+        }
+      });
+    }
+
+    // 2. Cocokkan juga berdasarkan teks tombol
+    if (r.texts && r.texts.length > 0) {
+      root.querySelectorAll('div, span, p, a, button').forEach(el => {
+        const txt = (el.innerText || '').trim().replace(/\s+/g, ' ');
+        if (txt && txt.length <= 60 && r.texts.includes(txt)) {
+          el.style.cursor = 'pointer'; el.setAttribute('data-clickable', 'true');
+          el.addEventListener('click', function(e) {
+            e.stopPropagation();
+            window.location.href = encodeURI(r.target);
+          });
+        }
+      });
+    }
+  });
+
+  // 3. Fallback koordinat klik (untuk ikon/tombol tanpa teks)
+  document.addEventListener('click', function(e) {
+    const rect = root.getBoundingClientRect();
+    const clickX = e.clientX - rect.left;
+    const clickY = e.clientY - rect.top;
+    for (const r of routes) {
+      if (r.box) {
+        if (clickX >= r.box.x - 4 && clickX <= r.box.x + r.box.w + 4 &&
+            clickY >= r.box.y - 4 && clickY <= r.box.y + r.box.h + 4) {
+          window.location.href = encodeURI(r.target);
+          return;
+        }
+      }
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

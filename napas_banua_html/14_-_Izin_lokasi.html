@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang='id'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+
+<style id="interactive-btn-style">
+  [layer-name^="Ke "], [data-clickable="true"] {
+    cursor: pointer !important;
+    transition: transform 0.12s ease, filter 0.15s ease, opacity 0.15s ease !important;
+    user-select: none;
+  }
+  [layer-name^="Ke "]:hover, [data-clickable="true"]:hover {
+    filter: brightness(0.92);
+  }
+  [layer-name^="Ke "]:active, [data-clickable="true"]:active {
+    transform: scale(0.97);
+    filter: brightness(0.85);
+  }
+</style>
+
+</head>
+<body style='margin:0;background:#1e1e1e;display:flex;justify-content:center;'>
+<!-- [Note for AI: This is raw Figma design HTML that uses absolute positioning or not quite perfect responsiveness. When
+    converting to code, make it fully responsive by avoiding absolute positioning and instead
+    use modern CSS techniques like flexbox, grid, and responsive units to look great on ALL screen sizes fluidly. Ensure it looks good
+    on all device sizes - mobile, tablet, and desktop. Preserve the design as perfectly as
+    possible, 100% pixel perfect is what we want in the output code. In some cases, there may be a placeholder grey square instead of an image.
+    We want to retain that placeholder square, not try to replace it with a better image. Note there may be
+    multiple screens in the figma design - sometimes this represents different states like
+    desktop vs mobile size or multiple steps in a flow - do your best to infer or ask the user] -->
+
+<style>:root{--warna-latar:#F7F7F3;--ruang-8:8px;--warna-teks-pendamping:#587078;--ruang-20:20px;--warna-teks-utama:#193942;--ruang-16:16px;--sudut-kartu:16px;--warna-putih:#FFF;--warna-utama:#0E6B8C;--warna-hijau-lembut:#E4F2EB;--warna-baik:#267650;--ruang-12:12px;--ruang-4:4px;}</style><!-- Figma selected node: 14 · Izin lokasi -->
+<div layer-name="14 · Izin lokasi" style="display:flex;width:390px;height:844px;flex-direction:column;align-items:flex-start;background:#F7F7F3;overflow:hidden;position:absolute;left:0px;top:0px"><div layer-name="Bilah peramban" style="display:flex;padding:8px;flex-direction:column;align-items:flex-start;align-self:stretch;background:#EFF1EE;overflow:hidden;position:relative"><div layer-name="▣  napasbanua.id" style="align-self:stretch;color:#587078;text-align:center;font-family:Inter;font-size:12px;font-style:normal;font-weight:500;line-height:145% /* 17.4px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:500;font-size:12px;color:rgba(88,112,120,1)">▣  napasbanua.id</span></div></div><div layer-name="Judul halaman" style="display:flex;padding:20px;flex-direction:column;align-items:flex-start;align-self:stretch;overflow:hidden;position:relative"><div layer-name="Temukan bantuan" style="align-self:stretch;color:#193942;font-family:Inter;font-size:24px;font-style:normal;font-weight:700;line-height:145% /* 34.8px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:700;font-size:24px;color:rgba(25,57,66,1)">Temukan bantuan</span></div><div layer-name="Izin lokasi bersifat pilihan" style="align-self:stretch;color:#587078;font-family:Inter;font-size:12px;font-style:normal;font-weight:500;line-height:145% /* 17.4px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:500;font-size:12px;color:rgba(88,112,120,1)">Izin lokasi bersifat pilihan</span></div></div><div layer-name="Area gulir" style="display:flex;padding:0 20px 20px 20px;flex-direction:column;justify-content:center;align-items:flex-start;gap:14px;flex:1 0 0;align-self:stretch;overflow-y:auto;position:relative"><div layer-name="Izin perangkat" style="display:flex;padding:16px;flex-direction:column;align-items:flex-start;gap:10px;align-self:stretch;border-radius:16px;background:#FFF;box-shadow:0 3px 12px 0 rgba(20, 56, 64, 0.04);overflow:hidden;position:relative"><div layer-name="⌖" style="align-self:stretch;color:#0E6B8C;font-family:Inter;font-size:48px;font-style:normal;font-weight:600;line-height:145% /* 69.6px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:600;font-size:48px;color:rgba(14,107,140,1)">⌖</span></div><div layer-name="Layanan yang dekat
+dengan Anda" style="align-self:stretch;color:#193942;font-family:Inter;font-size:28px;font-style:normal;font-weight:700;line-height:145% /* 40.6px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:700;font-size:28px;color:rgba(25,57,66,1)">Layanan yang dekat
+dengan Anda</span></div><div layer-name="Izinkan lokasi untuk memperkirakan jarak ruma" style="align-self:stretch;color:#193942;font-family:Inter;font-size:16px;font-style:normal;font-weight:400;line-height:145% /* 23.2px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:400;font-size:16px;color:rgba(25,57,66,1)">Izinkan lokasi untuk memperkirakan jarak rumah sakit. Anda tetap bisa memilih wilayah sendiri.</span></div></div><div layer-name="Privasi lokasi" style="display:flex;padding:16px;flex-direction:column;align-items:flex-start;gap:10px;align-self:stretch;border-radius:16px;background:#E4F2EB;overflow:hidden;position:relative"><div layer-name="Lokasi hanya dibaca di perangkat Anda, tidak " style="align-self:stretch;color:#267650;font-family:Inter;font-size:16px;font-style:normal;font-weight:500;line-height:145% /* 23.2px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:500;font-size:16px;color:rgba(38,118,80,1)">Lokasi hanya dibaca di perangkat Anda, tidak disimpan.</span></div></div><div layer-name="Ke · Peta & RS" data-component-name="Tombol" data-variant-name="Jenis=Utama" props='{Label:Izinkan lokasi,Jenis:Utama}' style="display:flex;height:52px;padding:14px 20px;justify-content:center;align-items:center;gap:10px;align-self:stretch;border-radius:16px;background:#0E6B8C;position:relative"><svg id="I2:825;2:100" layer-name="Icône · arrow" style="overflow:hidden;position:relative" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M3.33325 10H16.6666M12.4999 14.1667L16.6666 10L12.4999 5.83337" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</svg>
+<div layer-name="Lanjutkan" style="color:#FFF;font-family:Inter;font-size:16px;font-style:normal;font-weight:600;line-height:145% /* 23.2px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:600;font-size:16px;color:rgba(255,255,255,1)">Izinkan lokasi</span></div></div><div layer-name="Ke · Pilih wilayah" data-component-name="Tombol" data-variant-name="Jenis=Sekunder" props='{Label:Pilih kabupaten/kota manual,Jenis:Sekunder}' style="display:flex;height:52px;padding:14px 20px;justify-content:center;align-items:center;gap:10px;align-self:stretch;border-radius:16px;border:1px solid #DCE6E5;background:#FFF;position:relative"><svg id="I2:829;2:104" layer-name="Icône · arrow" style="overflow:hidden;position:relative" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M3.33325 10H16.6666M12.4999 14.1667L16.6666 10L12.4999 5.83337" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#0E6B8C"/>
+</svg>
+<div layer-name="Lanjutkan" style="color:#0E6B8C;font-family:Inter;font-size:16px;font-style:normal;font-weight:600;line-height:145% /* 23.2px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:600;font-size:16px;color:rgba(14,107,140,1)">Pilih kabupaten/kota manual</span></div></div><div layer-name="Jika izin ditolak, jarak ditampilkan dari pus" style="align-self:stretch;color:#587078;font-family:Inter;font-size:14px;font-style:normal;font-weight:400;line-height:145% /* 20.3px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:400;font-size:14px;color:rgba(88,112,120,1)">Jika izin ditolak, jarak ditampilkan dari pusat wilayah pilihan.</span></div></div><div layer-name="Navigasi bawah" data-component-name="Navigasi bawah" data-variant-name="Aktif=Peta & RS" props='{Aktif:Peta & RS}' style="display:flex;height:80px;padding:8px 8px 12px 8px;align-items:flex-start;flex-shrink:0;align-self:stretch;border:1px solid #DCE6E5;background:#FFF;position:relative"><div layer-name="Tab · Beranda" style="display:flex;padding:5px;flex-direction:column;align-items:center;gap:4px;flex:1 0 0;align-self:stretch;border-radius:12px;overflow:hidden;position:relative"><svg id="I2:834;2:177" layer-name="Icône · home" style="overflow:hidden;position:relative" width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2.75 9.16667L11 2.75L19.25 9.16667V19.25H13.75V12.8333H8.25V19.25H2.75V9.16667Z" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#587078"/>
+</svg>
+<div layer-name="Beranda" style="align-self:stretch;color:#587078;text-align:center;font-family:Inter;font-size:11px;font-style:normal;font-weight:500;line-height:145% /* 15.95px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:500;font-size:11px;color:rgba(88,112,120,1)">Beranda</span></div></div><div layer-name="Tab · Info ISPA" style="display:flex;padding:5px;flex-direction:column;align-items:center;gap:4px;flex:1 0 0;align-self:stretch;border-radius:12px;overflow:hidden;position:relative"><svg id="I2:834;2:181" layer-name="Icône · book" style="overflow:hidden;position:relative" width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.9167 4.58333C11.9167 4.58333 11.9167 2.75 10.0834 2.75H3.66675V18.3333H10.0834C11.9167 18.3333 11.9167 19.25 11.9167 19.25M11.9167 4.58333C11.9167 4.58333 11.9167 2.75 13.7501 2.75H18.3334V18.3333H13.7501C11.9167 18.3333 11.9167 19.25 11.9167 19.25M11.9167 4.58333V19.25" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#587078"/>
+</svg>
+<div layer-name="Info ISPA" style="align-self:stretch;color:#587078;text-align:center;font-family:Inter;font-size:11px;font-style:normal;font-weight:500;line-height:145% /* 15.95px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:500;font-size:11px;color:rgba(88,112,120,1)">Info ISPA</span></div></div><div layer-name="Tab · Peta & RS" style="display:flex;padding:5px;flex-direction:column;align-items:center;gap:4px;flex:1 0 0;align-self:stretch;border-radius:12px;background:#EAF4F7;overflow:hidden;position:relative"><svg id="I2:834;2:185" layer-name="Icône · pin" style="overflow:hidden;position:relative" width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M18.3334 9.16671C18.3334 14.6667 11.0001 20.1667 11.0001 20.1667C11.0001 20.1667 3.66675 14.6667 3.66675 9.16671C3.66675 7.22179 4.43937 5.35652 5.81463 3.98126C7.1899 2.60599 9.05516 1.83337 11.0001 1.83337C12.945 1.83337 14.8103 2.60599 16.1855 3.98126C17.5608 5.35652 18.3334 7.22179 18.3334 9.16671ZM13.7501 9.16671C13.7501 9.89605 13.4604 10.5955 12.9446 11.1113C12.4289 11.627 11.7294 11.9167 11.0001 11.9167C10.2707 11.9167 9.57126 11.627 9.05554 11.1113C8.53981 10.5955 8.25008 9.89605 8.25008 9.16671C8.25008 8.43736 8.53981 7.73789 9.05554 7.22216C9.57126 6.70644 10.2707 6.41671 11.0001 6.41671C11.7294 6.41671 12.4289 6.70644 12.9446 7.22216C13.4604 7.73789 13.7501 8.43736 13.7501 9.16671Z" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#0E6B8C"/>
+</svg>
+<div layer-name="Peta & RS" style="align-self:stretch;color:#0E6B8C;text-align:center;font-family:Inter;font-size:11px;font-style:normal;font-weight:600;line-height:145% /* 15.95px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:600;font-size:11px;color:rgba(14,107,140,1)">Peta & RS</span></div></div><div layer-name="Tab · Chatbot" style="display:flex;padding:5px;flex-direction:column;align-items:center;gap:4px;flex:1 0 0;align-self:stretch;border-radius:12px;overflow:hidden;position:relative"><svg id="I2:834;2:189" layer-name="Icône · chat" style="overflow:hidden;position:relative" width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M7.33341 8.24996H14.6667M7.33341 11H11.9167M3.66675 3.66663H18.3334V14.6666H8.25008L3.66675 18.3333V3.66663Z" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#587078"/>
+</svg>
+<div layer-name="Chatbot" style="align-self:stretch;color:#587078;text-align:center;font-family:Inter;font-size:11px;font-style:normal;font-weight:500;line-height:145% /* 15.95px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:500;font-size:11px;color:rgba(88,112,120,1)">Chatbot</span></div></div><div layer-name="Tab · Game" style="display:flex;padding:5px;flex-direction:column;align-items:center;gap:4px;flex:1 0 0;align-self:stretch;border-radius:12px;overflow:hidden;position:relative"><svg id="I2:834;2:193" layer-name="Icône · game" style="overflow:hidden;position:relative" width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.4166 8.24996V12.8333M4.12494 10.5416H8.70827M14.6666 9.16663H14.7583M16.4999 11.9166H16.5916M6.4166 6.41663H15.5833C19.2499 6.41663 21.0833 17.4166 18.3333 17.4166C16.4999 17.4166 14.6666 13.75 14.6666 13.75H7.33327C7.33327 13.75 5.49994 17.4166 3.6666 17.4166C0.916603 17.4166 2.74994 6.41663 6.4166 6.41663Z" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#587078"/>
+</svg>
+<div layer-name="Game" style="align-self:stretch;color:#587078;text-align:center;font-family:Inter;font-size:11px;font-style:normal;font-weight:500;line-height:145% /* 15.95px */;position:relative"><span style="font-family:Inter, -apple-system, Roboto, Helvetica, sans-serif;font-weight:500;font-size:11px;color:rgba(88,112,120,1)">Game</span></div></div></div></div>
+
+
+
+<script id="figma-auto-router">
+(function() {
+  const routes = [{"target": "04_-_Peta_&_rumah_sakit.html", "layer": "Ke · Peta & RS", "texts": ["Izinkan lokasi"], "box": {"x": 20.0, "y": 538.0, "w": 350.0, "h": 52.0}}, {"target": "15_-_Pilih_wilayah.html", "layer": "Ke · Pilih wilayah", "texts": ["Pilih kabupaten/kota manual"], "box": {"x": 20.0, "y": 604.0, "w": 350.0, "h": 52.0}}, {"target": "02_-_Beranda.html", "layer": "Tab · Beranda", "texts": ["Beranda"], "box": {"x": 9.0, "y": 773.0, "w": 74.4, "h": 58.0}}, {"target": "03_-_Info_ISPA.html", "layer": "Tab · Info ISPA", "texts": ["Info ISPA"], "box": {"x": 83.4, "y": 773.0, "w": 74.4, "h": 58.0}}, {"target": "04_-_Peta_&_rumah_sakit.html", "layer": "Tab · Peta & RS", "texts": ["Peta & RS"], "box": {"x": 157.8, "y": 773.0, "w": 74.4, "h": 58.0}}, {"target": "05_-_Chatbot.html", "layer": "Tab · Chatbot", "texts": ["Chatbot"], "box": {"x": 232.2, "y": 773.0, "w": 74.4, "h": 58.0}}, {"target": "08_-_Fakta_atau_mitos.html", "layer": "Tab · Game", "texts": ["Game"], "box": {"x": 306.6, "y": 773.0, "w": 74.4, "h": 58.0}}];
+  const root = document.querySelector('[layer-name]') || document.body.firstElementChild || document.body;
+
+  routes.forEach(r => {
+    // 1. Cocokkan langsung berdasarkan atribut layer-name
+    if (r.layer) {
+      root.querySelectorAll('[layer-name]').forEach(el => {
+        if (el.getAttribute('layer-name') === r.layer) {
+          el.style.cursor = 'pointer'; el.setAttribute('data-clickable', 'true');
+          el.addEventListener('click', function(e) {
+            e.stopPropagation();
+            window.location.href = encodeURI(r.target);
+          });
+        }
+      });
+    }
+
+    // 2. Cocokkan juga berdasarkan teks tombol
+    if (r.texts && r.texts.length > 0) {
+      root.querySelectorAll('div, span, p, a, button').forEach(el => {
+        const txt = (el.innerText || '').trim().replace(/\s+/g, ' ');
+        if (txt && txt.length <= 60 && r.texts.includes(txt)) {
+          el.style.cursor = 'pointer'; el.setAttribute('data-clickable', 'true');
+          el.addEventListener('click', function(e) {
+            e.stopPropagation();
+            window.location.href = encodeURI(r.target);
+          });
+        }
+      });
+    }
+  });
+
+  // 3. Fallback koordinat klik (untuk ikon/tombol tanpa teks)
+  document.addEventListener('click', function(e) {
+    const rect = root.getBoundingClientRect();
+    const clickX = e.clientX - rect.left;
+    const clickY = e.clientY - rect.top;
+    for (const r of routes) {
+      if (r.box) {
+        if (clickX >= r.box.x - 4 && clickX <= r.box.x + r.box.w + 4 &&
+            clickY >= r.box.y - 4 && clickY <= r.box.y + r.box.h + 4) {
+          window.location.href = encodeURI(r.target);
+          return;
+        }
+      }
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

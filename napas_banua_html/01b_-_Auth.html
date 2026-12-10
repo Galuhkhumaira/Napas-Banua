@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masuk & Daftar — Napas Banua</title>
+  <style>
+    :root {
+      --warna-latar: #F7F7F3;
+      --warna-putih: #FFFFFF;
+      --warna-utama: #0E6B8C;
+      --warna-teks-utama: #193942;
+      --warna-teks-pendamping: #587078;
+      --warna-hijau-lembut: #E4F2EB;
+      --border-soft: #DCE6E5;
+    }
+    * { box-sizing: border-box; font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif; }
+    body {
+      margin: 0;
+      background: #1e1e1e;
+      display: flex;
+      justify-content: center;
+    }
+    .phone-frame {
+      display: flex;
+      width: 390px;
+      min-height: 844px;
+      flex-direction: column;
+      background: var(--warna-latar);
+      color: var(--warna-teks-utama);
+      position: relative;
+      overflow-x: hidden;
+    }
+    .browser-bar {
+      display: flex;
+      padding: 8px;
+      background: #EFF1EE;
+      color: var(--warna-teks-pendamping);
+      font-size: 12px;
+      font-weight: 500;
+      justify-content: center;
+    }
+    .top-nav {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 16px 20px 8px 20px;
+    }
+    .btn-back {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      background: var(--warna-putih);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .content {
+      padding: 8px 20px 28px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      flex: 1;
+    }
+    .brand-title {
+      font-size: 24px;
+      font-weight: 700;
+      margin: 0;
+      line-height: 130%;
+    }
+    .brand-sub {
+      font-size: 13px;
+      color: var(--warna-teks-pendamping);
+      margin: 4px 0 0 0;
+      line-height: 145%;
+    }
+    .tab-group {
+      display: flex;
+      background: #EAF0EF;
+      padding: 4px;
+      border-radius: 14px;
+      gap: 4px;
+    }
+    .tab-btn {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      background: transparent;
+      color: var(--warna-teks-pendamping);
+      transition: all 0.15s ease;
+    }
+    .tab-btn.active {
+      background: var(--warna-putih);
+      color: var(--warna-utama);
+      box-shadow: 0 2px 8px rgba(20, 56, 64, 0.08);
+    }
+    .card {
+      background: var(--warna-putih);
+      border-radius: 16px;
+      padding: 16px;
+      border: 1px solid var(--border-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .field label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--warna-teks-utama);
+    }
+    .field input, .field select {
+      height: 44px;
+      padding: 0 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      font-size: 14px;
+      color: var(--warna-teks-utama);
+      background: #FAFBF9;
+      outline: none;
+    }
+    .field input:focus, .field select:focus {
+      border-color: var(--warna-utama);
+      background: #FFFFFF;
+    }
+    .row-2 {
+      display: flex;
+      gap: 10px;
+    }
+    .row-2 .field { flex: 1; }
+    .info-box {
+      background: var(--warna-hijau-lembut);
+      padding: 12px;
+      border-radius: 12px;
+      font-size: 12px;
+      line-height: 145%;
+      color: var(--warna-teks-utama);
+    }
+    .btn-primary {
+      height: 50px;
+      border-radius: 16px;
+      border: none;
+      background: var(--warna-utama);
+      color: #FFFFFF;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.12s ease, filter 0.15s ease;
+    }
+    .btn-primary:hover { filter: brightness(0.92); }
+    .btn-primary:active { transform: scale(0.98); }
+    .btn-ghost {
+      height: 44px;
+      border-radius: 14px;
+      border: 1px solid var(--border-soft);
+      background: var(--warna-putih);
+      color: var(--warna-teks-pendamping);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .hidden { display: none !important; }
+    .error-msg {
+      color: #D62839;
+      font-size: 12px;
+      font-weight: 500;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="phone-frame">
+    <div class="browser-bar">▣ &nbsp;napasbanua.id/akun</div>
+
+    <div class="top-nav">
+      <button class="btn-back" onclick="window.location.href='01_-_Mulai.html'" title="Kembali">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <path d="M15 18L9 12L15 6" stroke="#193942" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <div style="font-size: 14px; font-weight: 600; color: var(--warna-teks-pendamping);">Akses Pengguna</div>
+    </div>
+
+    <div class="content">
+      <div>
+        <h1 class="brand-title">Masuk ke Napas Banua</h1>
+        <p class="brand-sub">Data akun digunakan untuk memetakan statistik risiko ISPA per wilayah serta mempercepat rujukan faskes terdekat.</p>
+      </div>
+
+      <div class="tab-group">
+        <button id="tab-login" class="tab-btn active" onclick="switchTab('login')">Masuk</button>
+        <button id="tab-register" class="tab-btn" onclick="switchTab('register')">Daftar Baru</button>
+      </div>
+
+      <!-- FORM MASUK -->
+      <form id="form-login" class="card" onsubmit="handleLogin(event)">
+        <div class="field">
+          <label>Nomor HP atau NIK</label>
+          <input type="text" id="login-id" placeholder="Contoh: 081234567890" required />
+        </div>
+        <div class="field">
+          <label>Kata Sandi</label>
+          <input type="password" id="login-pass" placeholder="Masukkan kata sandi" required />
+        </div>
+        <div id="login-error" class="error-msg">Akun belum terdaftar. Silakan pilih tab "Daftar Baru".</div>
+        <button type="submit" class="btn-primary">Masuk ke Beranda</button>
+      </form>
+
+      <!-- FORM REGISTRASI -->
+      <form id="form-register" class="card hidden" onsubmit="handleRegister(event)">
+        <div class="field">
+          <label>Nama Lengkap</label>
+          <input type="text" id="reg-nama" placeholder="Nama sesuai KTP" required />
+        </div>
+        <div class="row-2">
+          <div class="field">
+            <label>No. HP / WhatsApp</label>
+            <input type="tel" id="reg-hp" placeholder="08xxxxxxxxxx" required />
+          </div>
+          <div class="field">
+            <label>Usia (Tahun)</label>
+            <input type="number" id="reg-usia" min="1" max="120" placeholder="25" required />
+          </div>
+        </div>
+        <div class="field">
+          <label>NIK (Opsional — untuk integrasi rujukan)</label>
+          <input type="text" id="reg-nik" maxlength="16" placeholder="16 digit NIK" />
+        </div>
+        <div class="field">
+          <label>Wilayah Domisili (Statistik Wilayah)</label>
+          <select id="reg-wilayah">
+            <option value="Banjarmasin">Kota Banjarmasin</option>
+            <option value="Banjarbaru">Kota Banjarbaru</option>
+            <option value="Kab. Banjar">Kabupaten Banjar</option>
+            <option value="Barito Kuala">Kabupaten Barito Kuala</option>
+            <option value="Tanah Laut">Kabupaten Tanah Laut</option>
+            <option value="Lainnya (Kalsel)">Wilayah Kalsel Lainnya</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Kategori Kelompok Kesehatan</label>
+          <select id="reg-kelompok">
+            <option value="Umum">Masyarakat Umum</option>
+            <option value="Asma / Jantung">Riwayat Asma / Jantung</option>
+            <option value="Ibu Hamil">Ibu Hamil</option>
+            <option value="Lansia (>60 th)">Lansia (&gt; 60 tahun)</option>
+            <option value="Pendamping Balita">Orang Tua / Pendamping Balita</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Buat Kata Sandi</label>
+          <input type="password" id="reg-pass" placeholder="Minimal 6 karakter" minlength="6" required />
+        </div>
+        <div class="info-box">
+          <strong>Manfaat Akun:</strong> Otomatis menyesuaikan peringatan kualitas udara sesuai kelompok kesehatanmu dan menyiapkan lembar rujukan cepat ke Puskesmas/RS.
+        </div>
+        <button type="submit" class="btn-primary">Daftar &amp; Lanjut ke Beranda</button>
+      </form>
+
+      <button class="btn-ghost" onclick="continueAsGuest()">Lanjut sebagai Tamu (Tanpa Rujukan)</button>
+    </div>
+  </div>
+
+  <script>
+    function switchTab(mode) {
+      const isLogin = mode === 'login';
+      document.getElementById('tab-login').classList.toggle('active', isLogin);
+      document.getElementById('tab-register').classList.toggle('active', !isLogin);
+      document.getElementById('form-login').classList.toggle('hidden', !isLogin);
+      document.getElementById('form-register').classList.toggle('hidden', isLogin);
+      document.getElementById('login-error').style.display = 'none';
+    }
+
+    function handleRegister(e) {
+      e.preventDefault();
+      const user = {
+        nama: document.getElementById('reg-nama').value.trim(),
+        hp: document.getElementById('reg-hp').value.trim(),
+        usia: document.getElementById('reg-usia').value,
+        nik: document.getElementById('reg-nik').value.trim() || '-',
+        wilayah: document.getElementById('reg-wilayah').value,
+        kelompok: document.getElementById('reg-kelompok').value,
+        pass: document.getElementById('reg-pass').value,
+        registeredAt: new Date().toISOString()
+      };
+
+      const users = JSON.parse(localStorage.getItem('nb_users') || '[]');
+      const idx = users.findIndex(u => u.hp === user.hp);
+      if (idx >= 0) users[idx] = user; else users.push(user);
+
+      localStorage.setItem('nb_users', JSON.stringify(users));
+      localStorage.setItem('nb_active_user', JSON.stringify(user));
+      window.location.href = '02_-_Beranda.html';
+    }
+
+    function handleLogin(e) {
+      e.preventDefault();
+      const id = document.getElementById('login-id').value.trim();
+      const pass = document.getElementById('login-pass').value;
+      const users = JSON.parse(localStorage.getItem('nb_users') || '[]');
+      const found = users.find(u => (u.hp === id || u.nik === id) && u.pass === pass);
+
+      if (found) {
+        localStorage.setItem('nb_active_user', JSON.stringify(found));
+        window.location.href = '02_-_Beranda.html';
+      } else if (users.length === 0) {
+        // Fallback demo cepat jika belum ada data tersimpan
+        const demoUser = {
+          nama: 'Warga Banua',
+          hp: id,
+          usia: '24',
+          nik: '6371010000000001',
+          wilayah: 'Banjarmasin',
+          kelompok: 'Umum'
+        };
+        localStorage.setItem('nb_active_user', JSON.stringify(demoUser));
+        window.location.href = '02_-_Beranda.html';
+      } else {
+        document.getElementById('login-error').style.display = 'block';
+      }
+    }
+
+    function continueAsGuest() {
+      localStorage.setItem('nb_active_user', JSON.stringify({
+        nama: 'Tamu',
+        wilayah: 'Banjarmasin',
+        kelompok: 'Umum',
+        isGuest: true
+      }));
+      window.location.href = '02_-_Beranda.html';
+    }
+  </script>
+</body>
+</html>
